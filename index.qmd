@@ -1,35 +1,29 @@
 ---
 title: "Supeng He"
 subtitle: "Research Assistant with Kan Xu, W. P. Carey School of Business, Arizona State University · Applying to PhD programs, Fall 2027"
-image: photo.jpg
-image-alt: "Photo of Supeng He"
 about:
-  template: trestles
-  image-shape: rounded
-  image-width: 13em
+  template: solana
   links:
-    - icon: envelope
-      text: Email
-      href: "mailto:TODO"
-    - icon: file-earmark-text
-      text: CV
-      href: cv.pdf
     - icon: github
       text: GitHub
       href: "https://github.com/kevinhsp"
-    - icon: linkedin
-      text: LinkedIn
-      href: "https://www.linkedin.com/in/TODO"
 ---
 
-I am a Research Assistant at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu on TODO: one phrase describing the research area. My research interests are in TODO: fields and questions. **I am applying to PhD programs in TODO: field for Fall 2027.**
+I am a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu. I have also worked as a research assistant on AI agents in the Computer Science Department at Ohio State University. **I am applying to PhD programs in Information Systems for Fall 2027**, with the goal of becoming a professor at a research business school.
+
+Outside academia, I am a technical co-founder of D2C Collection Inc. and was a business analyst intern at McKinsey & Company in Shanghai.
+
+## Research interests
+
+My research focuses on the "last mile" of applying AI in business: bridging the gap between raw model capabilities and reliable business value. Three questions guide my current work:
+
+1. Which business domains are best suited to large language models (LLMs), and how to build adaptive designs around them.
+2. How human employees and LLMs can be integrated to outperform either alone, while keeping people from being misled by model output.
+3. How organizational design principles can make multi-agent AI systems effective and reliable, and what mechanisms drive their coordination.
 
 ## Current research
 
-- **TODO: project title.** TODO: one sentence on the question and the data or method. With TODO: co-authors. *TODO: status.*
-- **TODO: project title.** TODO: one sentence on the question and the data or method. With TODO: co-authors. *TODO: status.*
-
-See [Research](research.qmd) for details and [Projects](projects.qmd) for code and data work.
+- **Game platform engagement**, with Kan Xu. How match quality and match outcomes relative to players' expectations shape when players leave an online multiplayer game platform, studied with deep survival models that combine graph attention and transformers. [Details](research.qmd).
 
 ## Education
 

@@ -37,39 +37,51 @@
   - `quarto publish gh-pages --no-prompt --no-browser` — manual publish (CI normally does this)
 
 ## Site structure
-- `index.qmd` — about page (template `trestles`). Sidebar: `photo.jpg`, name, position line, links
-  (Email, CV, GitHub, LinkedIn). Body: one bio paragraph (role, advisor, research interests, and the
-  bold "applying to PhD programs for Fall 2027" statement), "Current research" list, "Education" list.
-- `research.qmd` — Working Papers, Work in Progress, Conference Presentations. Entry format:
-  bold title, "with co-authors" line, one-paragraph abstract, italic status line
+- `index.qmd` — about page, template `solana` (no photo for now, decided 2026-11-23). Header: name,
+  position line, links (GitHub only until Supeng gives an email and LinkedIn URL). Body: bio
+  paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "applying to PhD
+  programs in Information Systems for Fall 2027"), one-sentence industry background, "Research
+  interests" (the three questions from Supeng's SOP), "Current research", "Education".
+- `research.qmd` — currently only "Work in Progress" (no working papers or presentations yet; add
+  those sections only when there is a real entry). Entry format: bold title, "with co-authors"
+  line, one-paragraph description, italic status line.
 - `projects.qmd` — listing of `projects/`; each project is `projects/<slug>/index.qmd`
   (may contain Python cells)
 - `blog.qmd` — listing of `posts/`; each post is `posts/<slug>/index.qmd`
-- `cv.qmd` — links to `cv.pdf` (placeholder PDF until the real CV replaces it)
+- `cv.qmd` + `cv.pdf` — hidden for now (decided 2026-11-23): `_quarto.yml` excludes `cv.qmd` via
+  `project: render: ["*.qmd", "!cv.qmd"]`, and CV is not in the navbar or links. To publish the CV:
+  replace `cv.pdf`, delete the `"!cv.qmd"` line, add CV back to the navbar and the about links.
+- `photo.jpg` — placeholder, unreferenced and therefore not published. To add a real photo: replace
+  it, then add `image: photo.jpg` to `index.qmd` (consider switching back to template `trestles`).
 - `404.qmd`
-- `_quarto.yml` — navbar Research · Projects · Blog · CV; footer with email/GitHub/LinkedIn;
-  theme flatly + `custom.scss`; `execute: freeze: auto`; `resources: [CNAME]`
+- `_quarto.yml` — navbar Research · Projects · Blog; footer GitHub only (add email/LinkedIn when
+  provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources: [CNAME]`
 - `.gitignore` — `/.quarto/`, `/_site/`, plus local-only `/.venv/`, `/.idea/`, `/_environment.local`
 - `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (Google Fonts,
   via flatly's `$web-font-path`), smaller type scale (h1 1.85rem, h2 1.4rem, h3 1.2rem, lead
-  1.1rem), deep-blue links and navbar highlight instead of flatly's teal. Keep it small.
+  1.1rem), deep-blue links and navbar highlight instead of flatly's teal, and one rule that keeps
+  the solana home page left-aligned below 992px (solana centres everything there). Keep it small.
 - Look and feel (decided 2026-10-06): conservative business-school style — navy navbar (flatly),
   deep-blue accents, white background, no gimmicks.
 
-## About Supeng (source of truth for placeholders)
+## About Supeng (source of truth for site content)
 - Name: Supeng He
 - Position line: Research Assistant with Kan Xu, W. P. Carey School of Business,
   Arizona State University · Applying to PhD programs, Fall 2027
+- Target field: Information Systems (PhD programs, Fall 2027 intake; most deadlines Dec 2026).
 - Education: MS Computer Science, Rice University; MS Business Analytics and Project Management,
-  University of Connecticut; BA Business, Drew University (minors in Data Science and Mathematics)
-- Email: TODO (not provided yet) · GitHub: kevinhsp · LinkedIn: TODO (not provided yet)
-- Research-interest text and paper descriptions come from Supeng. Until provided, use clearly
-  marked `TODO` placeholders. Never invent content.
-  `grep -rn TODO --include=*.qmd --include=*.yml .` lists everything still to fill in.
+  University of Connecticut; BA Business, Drew University (minors in Data Science and Mathematics).
+  Supeng's SOP and resume list a third minor, Economics; the site keeps the two minors Supeng
+  gave until Supeng confirms.
+- GitHub: kevinhsp · Email: not published yet (ask Supeng which address) · LinkedIn: not provided.
+- Research interests and project descriptions come from Supeng's own SOP and project notes.
+  Never invent content, publications, presentations or titles.
 
 ## Content rules
-- No empty sections, no "coming soon", no skills list, no news feed.
-- Placeholders are literal `TODO` strings.
+- No empty sections, no "coming soon", no skills list, no news feed, no visible TODO text on the
+  live site.
+- Research descriptions stay high-level: no unpublished results or numbers, no data-provider or
+  company names, nothing beyond what Supeng would say in an SOP.
 
 ## Working rules
 - Talk to Supeng in Chinese (中文). Code, file names and commit messages stay in English.
@@ -84,7 +96,8 @@
 - [x] First `quarto publish gh-pages` done
 - [x] GitHub Actions publish workflow green (first run 2026-10-06, 29 s, no Python needed)
 - [x] Pages source set to `gh-pages` (via gh api; custom domain supenghe.com already recorded)
-- [ ] Cloudflare DNS records added (Supeng, by hand)
+- [ ] Cloudflare DNS records added (Supeng, by hand; placeholder CNAME deleted 2026-11-23,
+  A records still need Proxy status set to DNS only)
 - [ ] Custom domain verified and Enforce HTTPS on (Supeng, by hand)
 
 ## Reference sites studied (2026-10-06)

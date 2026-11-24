@@ -2,29 +2,11 @@
 title: "Research"
 ---
 
-## Working Papers
-
-**TODO: paper title**\
-with TODO: co-authors
-
-TODO: one-paragraph abstract.
-
-*Status: TODO*
-
 ## Work in Progress
 
-**TODO: project title**\
-with TODO: co-authors
+**Game Platform Engagement**\
+with Kan Xu
 
-TODO: one-paragraph description of the question, data and method.
+Why do players leave an online multiplayer game platform? This project models each player's recent matches through two lenses: the quality of the match, meaning how well teammates and opponents are matched, and the outcome relative to what the player expected before the match. Deep survival models that combine graph attention over teammates and opponents with a transformer over recent matches predict when a player disengages.
 
-*Status: TODO*
-
-## Conference Presentations
-
-**TODO: abstract title**\
-with TODO: co-authors · TODO: conference, location, year
-
-TODO: one-paragraph abstract.
-
-*Status: TODO*
+*Status: work in progress*

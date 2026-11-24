@@ -1,5 +1,8 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "!cv.qmd"   # CV hidden for now; delete this line when the real cv.pdf is ready
   resources:
     - CNAME
 
@@ -14,20 +17,12 @@ website:
         href: projects.qmd
       - text: Blog
         href: blog.qmd
-      - text: CV
-        href: cv.qmd
   page-footer:
     left: "© 2026 Supeng He"
     right:
-      - icon: envelope
-        text: Email
-        href: "mailto:TODO"                          # TODO: real email
       - icon: github
         text: GitHub
         href: "https://github.com/kevinhsp"
-      - icon: linkedin
-        text: LinkedIn
-        href: "https://www.linkedin.com/in/TODO"     # TODO: real LinkedIn URL
 
 format:
   html:

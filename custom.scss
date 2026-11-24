@@ -19,3 +19,13 @@ $navbar-brand-font-size: 1.15rem;
 $link-color: #1f5a96;
 $navbar-light-hover-color: #cfe0f3;
 $navbar-light-active-color: #cfe0f3;
+
+/*-- scss:rules --*/
+// The solana about layout centres everything below the lg breakpoint, which makes long
+// paragraphs hard to read on phones and tablets. Keep the home page left-aligned.
+@media (max-width: 991.98px) {
+  div.quarto-about-solana .about-entity {
+    align-items: stretch;
+    text-align: left;
+  }
+}
