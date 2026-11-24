@@ -1,31 +1,45 @@
 [
   {
-    "objectID": "projects/sample-project/index.html",
-    "href": "projects/sample-project/index.html",
-    "title": "Sample project: a Monte Carlo estimate of π",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "This post is a sample that exercises the computational pipeline behind this site: the Python cell below runs locally, Quarto freezes its output into the repository, and GitHub Actions rebuilds the site without needing Python. The code draws random points in the unit square and estimates π from the share that lands inside the quarter circle.\n\n\nCode\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(2026)\nn = 20_000\nx, y = rng.random(n), rng.random(n)\ninside = x**2 + y**2 &lt;= 1\nestimate = 4 * np.cumsum(inside) / np.arange(1, n + 1)\n\nfig, ax = plt.subplots(figsize=(7, 3.8))\nax.plot(np.arange(1, n + 1), estimate, color=\"#2a78d6\", lw=1.8)\nax.axhline(np.pi, color=\"#52514e\", lw=1, ls=\"--\")\nax.set_xscale(\"log\")\nax.set_xlim(10, n)\nax.set_ylim(2.6, 3.7)\nax.set_xlabel(\"Number of random points\")\nax.set_ylabel(\"Estimate of π\")\nax.set_title(f\"Estimate after {n:,} points: {estimate[-1]:.4f}\", loc=\"left\", color=\"#0b0b0b\")\nfor side in (\"top\", \"right\"):\n    ax.spines[side].set_visible(False)\nax.grid(axis=\"y\", color=\"#e5e5e3\", lw=0.8)\nax.set_axisbelow(True)\nfig.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: Running Monte Carlo estimate of π as more points are drawn. The dashed line marks the true value."
+    "text": "Game Platform Engagement\nwith Kan Xu\nWhy do players leave an online multiplayer game platform? This project models each player’s recent matches through two lenses: the quality of the match, meaning how well teammates and opponents are matched, and the outcome relative to what the player expected before the match. Deep survival models that combine graph attention over teammates and opponents with a transformer over recent matches predict when a player disengages.\nStatus: work in progress"
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
+    "objectID": "research.html#work-in-progress",
+    "href": "research.html#work-in-progress",
+    "title": "Research",
     "section": "",
-    "text": "How this site is built\n\n\nQuarto, GitHub Actions and GitHub Pages, with computational pages frozen so the build server never runs Python.\n\n\n\n\n\nOct 6, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Game Platform Engagement\nwith Kan Xu\nWhy do players leave an online multiplayer game platform? This project models each player’s recent matches through two lenses: the quality of the match, meaning how well teammates and opponents are matched, and the outcome relative to what the player expected before the match. Deep survival models that combine graph attention over teammates and opponents with a transformer over recent matches predict when a player disengages.\nStatus: work in progress"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Sample project: a Monte Carlo estimate of π\n\n\n\nA small computational post that verifies Python figures render through Quarto’s freeze workflow.\n\n\n\n\n\n\nOct 6, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Supeng He",
     "section": "",
-    "text": "I am a Research Assistant at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu on TODO: one phrase describing the research area. My research interests are in TODO: fields and questions. I am applying to PhD programs in TODO: field for Fall 2027."
+    "text": "I am a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu. I have also worked as a research assistant on AI agents in the Computer Science Department at Ohio State University. I am applying to PhD programs in Information Systems for Fall 2027, with the goal of becoming a professor at a research business school.\nOutside academia, I am a technical co-founder of D2C Collection Inc. and was a business analyst intern at McKinsey & Company in Shanghai."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Supeng He",
+    "section": "Research interests",
+    "text": "Research interests\nMy research focuses on the “last mile” of applying AI in business: bridging the gap between raw model capabilities and reliable business value. Three questions guide my current work:\n\nWhich business domains are best suited to large language models (LLMs), and how to build adaptive designs around them.\nHow human employees and LLMs can be integrated to outperform either alone, while keeping people from being misled by model output.\nHow organizational design principles can make multi-agent AI systems effective and reliable, and what mechanisms drive their coordination."
   },
   {
     "objectID": "index.html#current-research",
     "href": "index.html#current-research",
     "title": "Supeng He",
     "section": "Current research",
-    "text": "Current research\n\nTODO: project title. TODO: one sentence on the question and the data or method. With TODO: co-authors. TODO: status.\nTODO: project title. TODO: one sentence on the question and the data or method. With TODO: co-authors. TODO: status.\n\nSee Research for details and Projects for code and data work."
+    "text": "Current research\n\nGame platform engagement, with Kan Xu. How match quality and match outcomes relative to players’ expectations shape when players leave an online multiplayer game platform, studied with deep survival models that combine graph attention and transformers. Details."
   },
   {
     "objectID": "index.html#education",
@@ -35,18 +49,11 @@
     "text": "Education\n\nMS Computer Science, Rice University\nMS Business Analytics and Project Management, University of Connecticut\nBA Business, Drew University — minors in Data Science and Mathematics"
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Download CV (PDF)"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Sample project: a Monte Carlo estimate of π\n\n\nA small computational post that verifies Python figures render through Quarto’s freeze workflow.\n\n\n\n\n\nOct 6, 2026\n\n\n\n\n\nNo matching items"
+    "text": "How this site is built\n\n\n\nQuarto, GitHub Actions and GitHub Pages, with computational pages frozen so the build server never runs Python.\n\n\n\n\n\n\nOct 6, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/how-this-site-is-built/index.html",
@@ -56,31 +63,10 @@
     "text": "This site is a Quarto website. The source lives in a public GitHub repository, and every push to the main branch runs a GitHub Actions workflow that renders the pages and pushes the output to the gh-pages branch, which GitHub Pages serves at supenghe.com.\nPages with code execute their Python cells only on my machine. Quarto’s freeze feature stores the results in the repository, so the build server never needs Python or Jupyter, and the published figures are exactly the ones rendered locally."
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "projects/sample-project/index.html",
+    "href": "projects/sample-project/index.html",
+    "title": "Sample project: a Monte Carlo estimate of π",
     "section": "",
-    "text": "TODO: paper title\nwith TODO: co-authors\nTODO: one-paragraph abstract.\nStatus: TODO"
-  },
-  {
-    "objectID": "research.html#working-papers",
-    "href": "research.html#working-papers",
-    "title": "Research",
-    "section": "",
-    "text": "TODO: paper title\nwith TODO: co-authors\nTODO: one-paragraph abstract.\nStatus: TODO"
-  },
-  {
-    "objectID": "research.html#work-in-progress",
-    "href": "research.html#work-in-progress",
-    "title": "Research",
-    "section": "Work in Progress",
-    "text": "Work in Progress\nTODO: project title\nwith TODO: co-authors\nTODO: one-paragraph description of the question, data and method.\nStatus: TODO"
-  },
-  {
-    "objectID": "research.html#conference-presentations",
-    "href": "research.html#conference-presentations",
-    "title": "Research",
-    "section": "Conference Presentations",
-    "text": "Conference Presentations\nTODO: abstract title\nwith TODO: co-authors · TODO: conference, location, year\nTODO: one-paragraph abstract.\nStatus: TODO"
+    "text": "This post is a sample that exercises the computational pipeline behind this site: the Python cell below runs locally, Quarto freezes its output into the repository, and GitHub Actions rebuilds the site without needing Python. The code draws random points in the unit square and estimates π from the share that lands inside the quarter circle.\n\n\nCode\nimport numpy as np\nimport matplotlib.pyplot as plt\n\nrng = np.random.default_rng(2026)\nn = 20_000\nx, y = rng.random(n), rng.random(n)\ninside = x**2 + y**2 &lt;= 1\nestimate = 4 * np.cumsum(inside) / np.arange(1, n + 1)\n\nfig, ax = plt.subplots(figsize=(7, 3.8))\nax.plot(np.arange(1, n + 1), estimate, color=\"#2a78d6\", lw=1.8)\nax.axhline(np.pi, color=\"#52514e\", lw=1, ls=\"--\")\nax.set_xscale(\"log\")\nax.set_xlim(10, n)\nax.set_ylim(2.6, 3.7)\nax.set_xlabel(\"Number of random points\")\nax.set_ylabel(\"Estimate of π\")\nax.set_title(f\"Estimate after {n:,} points: {estimate[-1]:.4f}\", loc=\"left\", color=\"#0b0b0b\")\nfor side in (\"top\", \"right\"):\n    ax.spines[side].set_visible(False)\nax.grid(axis=\"y\", color=\"#e5e5e3\", lw=0.8)\nax.set_axisbelow(True)\nfig.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: Running Monte Carlo estimate of π as more points are drawn. The dashed line marks the true value."
   }
 ]

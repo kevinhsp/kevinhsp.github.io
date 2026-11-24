@@ -1,31 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://supenghe.com/projects/sample-project/index.html</loc>
-    <lastmod>2026-10-07T03:51:29.791Z</lastmod>
-  </url>
-  <url>
-    <loc>https://supenghe.com/blog.html</loc>
-    <lastmod>2026-10-07T03:51:29.790Z</lastmod>
-  </url>
-  <url>
-    <loc>https://supenghe.com/index.html</loc>
-    <lastmod>2026-10-07T03:51:29.790Z</lastmod>
-  </url>
-  <url>
-    <loc>https://supenghe.com/cv.html</loc>
-    <lastmod>2026-10-07T03:51:29.790Z</lastmod>
+    <loc>https://supenghe.com/research.html</loc>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
   </url>
   <url>
     <loc>https://supenghe.com/projects.html</loc>
-    <lastmod>2026-10-07T03:51:29.791Z</lastmod>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://supenghe.com/index.html</loc>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
+  </url>
+  <url>
+    <loc>https://supenghe.com/blog.html</loc>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
   </url>
   <url>
     <loc>https://supenghe.com/posts/how-this-site-is-built/index.html</loc>
-    <lastmod>2026-10-07T03:51:29.791Z</lastmod>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
   </url>
   <url>
-    <loc>https://supenghe.com/research.html</loc>
-    <lastmod>2026-10-07T03:51:29.791Z</lastmod>
+    <loc>https://supenghe.com/projects/sample-project/index.html</loc>
+    <lastmod>2026-11-24T02:51:39.993Z</lastmod>
   </url>
 </urlset>
