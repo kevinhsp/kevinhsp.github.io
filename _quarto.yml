@@ -3,6 +3,12 @@ project:
   render:
     - "*.qmd"
     - "!cv.qmd"   # CV hidden for now; delete this line when the real cv.pdf is ready
+    # Projects and Blog hidden for now; to bring them back, delete the next four lines
+    # and add the two navbar items again
+    - "!projects.qmd"
+    - "!blog.qmd"
+    - "!projects/"
+    - "!posts/"
   resources:
     - CNAME
 
@@ -13,10 +19,6 @@ website:
     right:
       - text: Research
         href: research.qmd
-      - text: Projects
-        href: projects.qmd
-      - text: Blog
-        href: blog.qmd
   page-footer:
     left: "© 2026 Supeng He"
     right:

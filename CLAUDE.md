@@ -45,6 +45,9 @@
 - `research.qmd` — currently only "Work in Progress" (no working papers or presentations yet; add
   those sections only when there is a real entry). Entry format: bold title, "with co-authors"
   line, one-paragraph description, italic status line.
+- Projects and Blog — hidden for now (Supeng, 2026-12-03): files are kept, but `_quarto.yml`
+  excludes `projects.qmd`, `blog.qmd`, `projects/` and `posts/` from render and the navbar has no
+  entries for them. To restore: delete those four exclusion lines and add the navbar items back.
 - `projects.qmd` — listing of `projects/`; each project is `projects/<slug>/index.qmd`
   (may contain Python cells)
 - `blog.qmd` — listing of `posts/`; each post is `posts/<slug>/index.qmd`
@@ -54,7 +57,7 @@
 - `photo.jpg` — placeholder, unreferenced and therefore not published. To add a real photo: replace
   it, then add `image: photo.jpg` to `index.qmd` (consider switching back to template `trestles`).
 - `404.qmd`
-- `_quarto.yml` — navbar Research · Projects · Blog; footer GitHub only (add email/LinkedIn when
+- `_quarto.yml` — navbar Research only (Projects and Blog hidden); footer GitHub only (add email/LinkedIn when
   provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources: [CNAME]`
 - `.gitignore` — `/.quarto/`, `/_site/`, plus local-only `/.venv/`, `/.idea/`, `/_environment.local`
 - `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (Google Fonts,
