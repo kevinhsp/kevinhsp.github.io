@@ -39,8 +39,8 @@
 ## Site structure
 - `index.qmd` — about page, template `solana` (no photo for now, decided 2026-11-23). Header: name,
   position line, links (GitHub only until Supeng gives an email and LinkedIn URL). Body: bio
-  paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "applying to PhD
-  programs in Information Systems for Fall 2027"), one-sentence industry background, "Research
+  paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "I am applying to PhD
+  programs for Fall 2027", wording set by Supeng on 2026-12-03), one-sentence industry background, "Research
   interests" (the three questions from Supeng's SOP), "Current research", "Education".
 - `research.qmd` — currently only "Work in Progress" (no working papers or presentations yet; add
   those sections only when there is a real entry). Entry format: bold title, "with co-authors"

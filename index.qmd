@@ -9,7 +9,7 @@ about:
       href: "https://github.com/kevinhsp"
 ---
 
-I am a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu. I have also worked as a research assistant on AI agents in the Computer Science Department at Ohio State University. **I am applying to PhD programs in Information Systems for Fall 2027**, with the goal of becoming a professor at a research business school.
+I am a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu. I have also worked as a research assistant on AI agents in the Computer Science Department at Ohio State University. **I am applying to PhD programs for Fall 2027**.
 
 Outside academia, I am a technical co-founder of D2C Collection Inc. and was a business analyst intern at McKinsey & Company in Shanghai.
 
