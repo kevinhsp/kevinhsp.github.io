@@ -70,7 +70,7 @@
 ## About Supeng (source of truth for site content)
 - Name: Supeng He
 - Position line: Research Assistant with Kan Xu, W. P. Carey School of Business,
-  Arizona State University · Applying to PhD programs, Fall 2027
+  Arizona State University
 - Target field: Information Systems (PhD programs, Fall 2027 intake; most deadlines Dec 2026).
 - Education: MS Computer Science, Rice University; MS Business Analytics and Project Management,
   University of Connecticut; BA Business, Drew University (minors in Data Science and Mathematics).

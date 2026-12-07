@@ -1,6 +1,6 @@
 ---
 title: "Supeng He"
-subtitle: "Research Assistant with Kan Xu, W. P. Carey School of Business, Arizona State University · Applying to PhD programs, Fall 2027"
+subtitle: "Research Assistant with Kan Xu, W. P. Carey School of Business, Arizona State University"
 about:
   template: solana
   links:
