@@ -19,7 +19,9 @@
   A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
   CNAME `www` → kevinhsp.github.io. All five must be "DNS only" (grey cloud, not proxied),
   otherwise GitHub cannot issue the TLS certificate. GitHub Settings → Pages: custom domain
-  supenghe.com, then "Enforce HTTPS" once the DNS check passes.
+  supenghe.com, then "Enforce HTTPS" once the DNS check passes. If the certificate request does not
+  start by itself, remove the custom domain and add it again right away (this worked on 2026-12-22;
+  the site was unreachable for about 2 seconds).
 
 ## Local tooling (Windows 11)
 - Python: project virtualenv `.venv` (Python 3.13, created by PyCharm) with `jupyter` and
@@ -130,7 +132,8 @@
 - [x] Pages source set to `gh-pages` (via gh api; custom domain supenghe.com already recorded)
 - [x] Cloudflare DNS records added (placeholder CNAME deleted 2026-11-23, A records set to DNS only
   2026-12-22; GitHub's domain check passes for supenghe.com and www)
-- [ ] TLS certificate issued by GitHub, then Enforce HTTPS on
+- [x] TLS certificate issued by GitHub on 2026-12-22 for supenghe.com and www (GitHub renews it)
+- [ ] Enforce HTTPS on (only after Supeng's OK)
 
 ## Reference sites studied (2026-10-06)
 Structure of the home and research pages follows what well-made predoc/RA sites do:
