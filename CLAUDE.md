@@ -40,8 +40,8 @@
 - `index.qmd` — about page, template `solana` (no photo for now, decided 2026-11-23). Header: name,
   position line, links (GitHub only until Supeng gives an email and LinkedIn URL). Body: bio
   paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "I am applying to PhD
-  programs for Fall 2027", wording set by Supeng on 2026-12-03), one-sentence industry background, "Research
-  interests" (the three questions from Supeng's SOP), "Current research", "Selected projects" (four
+  programs for Fall 2027", wording set by Supeng on 2026-12-03; no industry background, Supeng
+  2026-12-22: the page is mainly about the research interests), "Research interests" (the three questions from Supeng's SOP), "Current research", "Selected projects" (four
   links with a plain-language line each, next to a small replay of the agent), "Education".
 - `research.qmd` — currently only "Work in Progress" (no working papers or presentations yet; add
   those sections only when there is a real entry). Entry format: bold title, "with co-authors"
@@ -51,7 +51,7 @@
   tagline in plain words, says what was done and what came out ("Result."), and keeps the jargon in
   the grey "Technical details" note. RLHF, Deep RL and GPT are text with one static `.exhibit` next
   to it (`.split`); only the computer-use agent is animated (renamed from "Screen-Understanding
-  Agent" by Supeng on 2026-12-22; its GitHub repo keeps the old name), because Supeng found forced
+  Agent" by Supeng on 2026-12-22, GitHub repo included), because Supeng found forced
   animations wrong for the other three.
 - `assets/projects/` — `projects.css` (layout of the page and of "Selected projects" on the home
   page) and `agent.js`, which draws the agent replay into each `.stage` from `data/agent.json` and

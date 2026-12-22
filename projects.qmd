@@ -70,7 +70,7 @@ An AI agent that decides what to click and type on a computer
 :::
 
 ::: {.meta}
-Oct. 2025 · [Code on GitHub](https://github.com/kevinhsp/screen-understanding-agent)
+Oct. 2025 · [Code on GitHub](https://github.com/kevinhsp/computer-use-agent)
 :::
 
 ::: {.stage data-label="Animated replay of two agent sessions. The agent finds the elements on a flight search page and chooses six operations, then works through three pages of a DMV site to book a knowledge test."}
