@@ -176,23 +176,23 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="screen-agent" class="level2 project">
-<h2 class="anchored" data-anchor-id="screen-agent">Screen-Understanding Agent</h2>
+<section id="computer-use-agent" class="level2 project">
+<h2 class="anchored" data-anchor-id="computer-use-agent">Computer-Use Agent</h2>
 <div class="tagline">
-<p>An AI agent that reads the screen and plans the next step</p>
+<p>An AI agent that decides what to click and type on a computer</p>
 </div>
 <div class="meta">
 <p>Oct.&nbsp;2025 · <a href="https://github.com/kevinhsp/screen-understanding-agent">Code on GitHub</a></p>
 </div>
-<div class="stage" data-label="Animated replay of two agent sessions. The agent detects the elements on a flight search page and plans six actions, then works through three pages of a DMV site to book a knowledge test.">
+<div class="stage" data-label="Animated replay of two agent sessions. The agent finds the elements on a flight search page and chooses six operations, then works through three pages of a DMV site to book a knowledge test.">
 
 </div>
 <div class="words">
 <div>
-<p>This agent is built on a large language model. Given a task, such as finding a flight, it looks at a screenshot, lists what is on the page and decides what to do next. It remembers earlier steps and writes out its reasoning. Across more than ten real interfaces, including shopping, flight booking and scheduling, I found that long tasks need two things at once: locating each button and field precisely, and understanding the screen as a whole.</p>
+<p>This agent is built on a large language model. Given a task, such as finding a flight, it looks at a screenshot, lists what is on the page and decides the next operations: which button to click, which field to fill in and what to type. It remembers earlier steps and writes out its reasoning. Across more than ten real interfaces, including shopping, flight booking and scheduling, I found that long tasks need two things at once: locating each button and field precisely, and understanding the screen as a whole.</p>
 </div>
 <div class="note">
-<p>Two saved sessions. The boxes, the plan and the chosen elements are the agent’s own output, stored as structured JSON. It plans the steps but does not click by itself; the pointer is added here to show each choice.</p>
+<p>Two saved sessions. The boxes, the plan and the chosen elements are the agent’s own output, stored as structured JSON. It decides the operations but does not carry them out by itself; the pointer is added here to show each choice.</p>
 </div>
 </div>
 </section>

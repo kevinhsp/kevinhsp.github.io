@@ -1,6 +1,6 @@
-/* The animated replay in the Screen-Understanding Agent project, and its small version on the home page.
-   Usage: <div class="stage" data-label="..."></div>. On the home page data-compact="screen-agent" also
-   makes the picture open the link that ends in #screen-agent.
+/* The animated replay in the Computer-Use Agent project, and its small version on the home page.
+   Usage: <div class="stage" data-label="..."></div>. On the home page data-compact="computer-use-agent"
+   also makes the picture open the link that ends in #computer-use-agent.
    The replay has its own clock t (seconds) and redraws itself completely from t, so it can be paused,
    resized or shown as a still at any moment. data/agent.json and the screenshots in img/ come from two
    saved sessions of the agent; only the pointer is added. */
