@@ -1,9 +1,191 @@
 ---
 title: "Projects"
-listing:
-  contents: projects
-  sort: "date desc"
-  type: default
-  fields: [image, date, title, description]
-  categories: false
+page-layout: full
+css: assets/projects/projects.css
+include-after-body:
+  text: |
+    <noscript><style>.stage { display: none; }</style></noscript>
+    <script src="assets/projects/agent.js"></script>
 ---
+
+::: {.project}
+
+## RLHF Pipeline {#rlhf}
+
+::: {.tagline}
+Teaching a language model which answers are better
+:::
+
+::: {.meta}
+Nov. 2025 · [Code on GitHub](https://github.com/kevinhsp/LLM-SFTRL)
+:::
+
+::: {.split}
+
+::: {}
+Assistants such as ChatGPT learn partly from feedback. People see two answers to the same question and mark the better one, and the model learns from their choices. This is called reinforcement learning from human feedback (RLHF). I built the process end to end with small open models, in three steps:
+
+1. **Follow instructions.** Fine-tune a language model on about 500 examples of requests and answers.
+2. **Judge answers.** Train a second model on 40,000 pairs of answers to tell which one is better. It works like a logit choice model: each answer gets a score, and the gap between two scores gives the chance that one is preferred over the other.
+3. **Improve answers.** Let a language model practice while the second model scores what it writes. I compared two versions, with and without a penalty for drifting away from the original model. The penalty is meant to keep the model from gaming the score.
+
+**Result.** On 1,600 new pairs, the second model picks the better answer 71.5% of the time; guessing would give 50%. In my short training runs, step 3 raised the average score only slightly, with or without the penalty.
+:::
+
+::: {.exhibit}
+**Question**\
+"What are the benefits of owning a smart TV? I am going to purchase a new TV but am unsure whether or not to get this type of product."
+
+**Answer A**, marked as better by a person\
+"The benefit is that it learns about your usage habits, and you can change channels, run apps, and make other adjustments through voice commands. …"
+
+**Answer B**\
+"Smart TVs are TVs that are more interactive, sometimes they can even connect to the internet and display sites or online content from a computer or phone."
+
+**The model's prediction: which is better?**
+
+::: {.odds}
+[A 67%]{style="flex: 67"} [B 33%]{style="flex: 33"}
+:::
+
+::: {.note}
+One of the 1,600 test pairs. The example is from Anthropic's public HH-RLHF data; answer A is shortened.
+:::
+:::
+
+::: {.note}
+**Technical details.** OpenRLHF, DeepSpeed and vLLM on a single GPU. Step 1 uses Qwen3-0.6B; the reward model (step 2) and PPO (step 3) use SmolLM2-135M. Average reward on 160 held-out prompts: 0.98 before PPO, 1.02 after 10 steps with a KL penalty, 1.06 after 20 steps without one. The 40,000 pairs come from a public dataset that mixes human judgments with ratings by AI models.
+:::
+
+:::
+
+:::
+
+::: {.project}
+
+## Screen-Understanding Agent {#screen-agent}
+
+::: {.tagline}
+An AI agent that reads the screen and plans the next step
+:::
+
+::: {.meta}
+Oct. 2025 · [Code on GitHub](https://github.com/kevinhsp/screen-understanding-agent)
+:::
+
+::: {.stage data-label="Animated replay of two agent sessions. The agent detects the elements on a flight search page and plans six actions, then works through three pages of a DMV site to book a knowledge test."}
+:::
+
+::: {.words}
+
+::: {}
+This agent is built on a large language model. Given a task, such as finding a flight, it looks at a screenshot, lists what is on the page and decides what to do next. It remembers earlier steps and writes out its reasoning. Across more than ten real interfaces, including shopping, flight booking and scheduling, I found that long tasks need two things at once: locating each button and field precisely, and understanding the screen as a whole.
+:::
+
+::: {.note}
+Two saved sessions. The boxes, the plan and the chosen elements are the agent's own output, stored as structured JSON. It plans the steps but does not click by itself; the pointer is added here to show each choice.
+:::
+
+:::
+
+:::
+
+::: {.project}
+
+## Deep Reinforcement Learning Implementations {#deep-rl}
+
+::: {.tagline}
+Learning by trial and error
+:::
+
+::: {.meta}
+Oct. 2025
+:::
+
+::: {.split}
+
+::: {}
+Reinforcement learning is how software learns to make a sequence of decisions: it tries something, sees a score and adjusts. It suits problems where today's choice changes tomorrow's options, from robot control to dynamic pricing.
+
+I wrote key parts of two standard algorithms, PPO and TD3, inside Spinning Up, OpenAI's open teaching framework, which supplies the rest of the training code. PPO is also the method behind step 3 of the RLHF pipeline above.
+
+I then used TD3 to train a simulated robot to run. Nobody shows it how to move; it only gets a score that goes up when it moves forward faster.
+
+**Result.** Before training, the robot stays where it is. After 40,000 practice steps, it runs 31 meters in 7.5 seconds.
+:::
+
+::: {.exhibit}
+**Before training:** stays where it is
+
+![](assets/projects/img/robot-before.webp){fig-alt="A simulated two-legged robot standing still on a checkered floor."}
+
+**After training:** runs 31 meters in 7.5 seconds
+
+![](assets/projects/img/robot-after.webp){fig-alt="The same robot in three positions from left to right, running across the floor."}
+
+::: {.note}
+Pictures from the simulator. Each one shows three moments, 0.45 seconds apart.
+:::
+:::
+
+::: {.note}
+**Technical details.** PyTorch. PPO: a diagonal Gaussian policy with sampling and log-likelihoods. TD3: twin Q-networks, target policy smoothing and the policy loss. The robot is HalfCheetah in the MuJoCo simulator; its average test return rose from −66 to 556.
+:::
+
+:::
+
+:::
+
+::: {.project}
+
+## GPT-style Transformer, from Scratch {#transformer}
+
+::: {.tagline}
+How a language model learns to write
+:::
+
+::: {.meta}
+Aug. 2025
+:::
+
+::: {.split}
+
+::: {}
+Models like ChatGPT write by predicting what comes next, one small piece at a time. I built a small model of the same kind in PyTorch, following Andrej Karpathy's lecture "Let's build GPT", and trained it on about 1 MB of Shakespeare to predict the next character.
+
+**Result.** Before training, the model produces random characters. After training, its lines look like a play: the layout, the names and most of the words are right, but the sentences do not mean much. It has learned how the text sounds, not what it means.
+:::
+
+::: {.exhibit}
+**Before training**
+
+```{.sample}
+ROMEO:
+,gXa K.gqy.ATeM$
+
+iOgr?rpeypLQ&vTU3;nyqEgNKOpnwGWVcNf$;JsxCOXuaqL?LU?hHoEd
+```
+
+**After training**
+
+```{.sample}
+ROMEO:
+I think my heart is uncons: but it, it may still
+one only cannot be much.
+
+MERCUTIO:
+Then bend another.
+```
+
+::: {.note}
+Real output. "ROMEO:" was given as the start; the model wrote the rest.
+:::
+:::
+
+::: {.note}
+**Technical details.** 6 layers with 6 attention heads each, 10.8 million parameters. Causal self-attention, residual connections and layer normalization, plus a training loop with validation checks and a text generation loop. Lowest validation loss: 1.43.
+:::
+
+:::
+
+:::

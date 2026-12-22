@@ -3,14 +3,14 @@ project:
   render:
     - "*.qmd"
     - "!cv.qmd"   # CV hidden for now; delete this line when the real cv.pdf is ready
-    # Projects and Blog hidden for now; to bring them back, delete the next four lines
-    # and add the two navbar items again
-    - "!projects.qmd"
+    # Blog hidden for now; to bring it back, delete the "!blog.qmd" and "!posts/" lines
+    # and add the navbar item again. projects/ only holds the old sample page.
     - "!blog.qmd"
     - "!projects/"
     - "!posts/"
   resources:
     - CNAME
+    - "assets/projects/**"
 
 website:
   title: "Supeng He"
@@ -19,6 +19,8 @@ website:
     right:
       - text: Research
         href: research.qmd
+      - text: Projects
+        href: projects.qmd
   page-footer:
     left: "© 2026 Supeng He"
     right:

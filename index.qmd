@@ -1,6 +1,11 @@
 ---
 title: "Supeng He"
 subtitle: "Research Assistant with Kan Xu, W. P. Carey School of Business, Arizona State University"
+css: assets/projects/projects.css
+include-after-body:
+  text: |
+    <noscript><style>.stage { display: none; }</style></noscript>
+    <script src="assets/projects/agent.js"></script>
 about:
   template: solana
   links:
@@ -24,6 +29,35 @@ My research focuses on the "last mile" of applying AI in business: bridging the 
 ## Current research
 
 - **Game platform engagement**, with Kan Xu. How match quality and match outcomes relative to players' expectations shape when players leave an online multiplayer game platform, studied with deep survival models that combine graph attention and transformers. [Details](research.qmd).
+
+## Selected projects
+
+::: {.picks}
+
+::: {}
+[**RLHF Pipeline**](projects.qmd#rlhf)\
+Teaching a language model which answers are better.
+
+[**Screen-Understanding Agent**](projects.qmd#screen-agent)\
+An AI agent that reads the screen and plans the next step.
+
+[**Deep Reinforcement Learning**](projects.qmd#deep-rl)\
+Teaching a simulated robot to run by trial and error.
+
+[**GPT-style Transformer**](projects.qmd#transformer)\
+A small language model, built from scratch, that learns to write.
+:::
+
+::: {}
+::: {.stage data-compact="screen-agent" data-label="Animation: the screen-understanding agent finds the elements on a flight search page and plans its steps."}
+:::
+
+::: {.caption}
+The screen-understanding agent plans a flight search.
+:::
+:::
+
+:::
 
 ## Education
 

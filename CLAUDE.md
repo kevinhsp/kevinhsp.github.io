@@ -41,15 +41,28 @@
   position line, links (GitHub only until Supeng gives an email and LinkedIn URL). Body: bio
   paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "I am applying to PhD
   programs for Fall 2027", wording set by Supeng on 2026-12-03), one-sentence industry background, "Research
-  interests" (the three questions from Supeng's SOP), "Current research", "Education".
+  interests" (the three questions from Supeng's SOP), "Current research", "Selected projects" (four
+  links with a plain-language line each, next to a small replay of the agent), "Education".
 - `research.qmd` — currently only "Work in Progress" (no working papers or presentations yet; add
   those sections only when there is a real entry). Entry format: bold title, "with co-authors"
   line, one-paragraph description, italic status line.
-- Projects and Blog — hidden for now (Supeng, 2026-12-03): files are kept, but `_quarto.yml`
-  excludes `projects.qmd`, `blog.qmd`, `projects/` and `posts/` from render and the navbar has no
-  entries for them. To restore: delete those four exclusion lines and add the navbar items back.
-- `projects.qmd` — listing of `projects/`; each project is `projects/<slug>/index.qmd`
-  (may contain Python cells)
+- `projects.qmd` — hand-written page with the four projects of Supeng's resume, in resume order
+  (Supeng, 2026-12-22). Written for a business-school IS reader: every project starts with a one-line
+  tagline in plain words, says what was done and what came out ("Result."), and keeps the jargon in
+  the grey "Technical details" note. RLHF, Deep RL and GPT are text with one static `.exhibit` next
+  to it (`.split`); only the screen-understanding agent is animated, because Supeng found forced
+  animations wrong for the other three.
+- `assets/projects/` — `projects.css` (layout of the page and of "Selected projects" on the home
+  page) and `agent.js`, which draws the agent replay into each `.stage` from `data/agent.json` and
+  the screenshots in `img/` (two saved sessions). The replay runs only while visible and shows a
+  still for `prefers-reduced-motion`; `data-compact` gives the small home page version. The exhibits
+  are real output, never simulated: an answer pair from the reward model's test set with the model's
+  own prediction (score gap -1.264 vs -1.952, logistic, 67%), MuJoCo pictures of the TD3 policy
+  before and after training (`robot-*.webp`), and text sampled from the GPT with random weights and
+  with the saved checkpoint. The exhibit texts are plain Markdown in `projects.qmd`.
+- Blog — hidden for now (Supeng, 2026-12-03): files are kept, but `_quarto.yml` excludes
+  `blog.qmd`, `posts/` and `projects/` (which only holds the old sample page) from render. To bring
+  the blog back: delete the `"!blog.qmd"` and `"!posts/"` lines and add the navbar item.
 - `blog.qmd` — listing of `posts/`; each post is `posts/<slug>/index.qmd`
 - `cv.qmd` + `cv.pdf` — hidden for now (decided 2026-11-23): `_quarto.yml` excludes `cv.qmd` via
   `project: render: ["*.qmd", "!cv.qmd"]`, and CV is not in the navbar or links. To publish the CV:
@@ -57,15 +70,17 @@
 - `photo.jpg` — placeholder, unreferenced and therefore not published. To add a real photo: replace
   it, then add `image: photo.jpg` to `index.qmd` (consider switching back to template `trestles`).
 - `404.qmd`
-- `_quarto.yml` — navbar Research only (Projects and Blog hidden); footer GitHub only (add email/LinkedIn when
-  provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources: [CNAME]`
+- `_quarto.yml` — navbar Research and Projects; footer GitHub only (add email/LinkedIn when
+  provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources`: `CNAME` and
+  `assets/projects/**`
 - `.gitignore` — `/.quarto/`, `/_site/`, plus local-only `/.venv/`, `/.idea/`, `/_environment.local`
 - `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (Google Fonts,
   via flatly's `$web-font-path`), smaller type scale (h1 1.85rem, h2 1.4rem, h3 1.2rem, lead
   1.1rem), deep-blue links and navbar highlight instead of flatly's teal, and one rule that keeps
   the solana home page left-aligned below 992px (solana centres everything there). Keep it small.
 - Look and feel (decided 2026-10-06): conservative business-school style — navy navbar (flatly),
-  deep-blue accents, white background, no gimmicks.
+  deep-blue accents, white background, no gimmicks. The agent replay is the one exception
+  (Supeng, 2026-12-22).
 
 ## About Supeng (source of truth for site content)
 - Name: Supeng He
@@ -85,6 +100,11 @@
   live site.
 - Research descriptions stay high-level: no unpublished results or numbers, no data-provider or
   company names, nothing beyond what Supeng would say in an SOP.
+- Project numbers come from the project's own logs or checkpoints, and the text says which model or
+  framework was used (SmolLM2 for reward model and PPO, Spinning Up for the RL code, Karpathy's
+  lecture for the GPT).
+- Write for a business-school IS professor: plain words first, technical terms only where explained
+  or in a "Technical details" note (Supeng, 2026-12-22).
 
 ## Working rules
 - Talk to Supeng in Chinese (中文). Code, file names and commit messages stay in English.
