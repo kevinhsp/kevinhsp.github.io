@@ -13,7 +13,7 @@
   is committed so CI never needs Python/Jupyter. After editing any page with code cells, run
   `quarto render` and commit the updated `_freeze/`.
 - Custom domain: `CNAME` in the repo root contains `supenghe.com` and is copied into the site via
-  `project: resources: [CNAME]`.
+  `project: resources`.
 - DNS lives on Cloudflare and is managed by hand by Supeng (never via tooling). Required records:
   A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
   CNAME `www` → kevinhsp.github.io. All five must be "DNS only" (grey cloud, not proxied),
@@ -67,7 +67,8 @@
 - `blog.qmd` — listing of `posts/`; each post is `posts/<slug>/index.qmd`
 - `cv.qmd` + `cv.pdf` — hidden for now (decided 2026-11-23): `_quarto.yml` excludes `cv.qmd` via
   `project: render: ["*.qmd", "!cv.qmd"]`, and CV is not in the navbar or links. To publish the CV:
-  replace `cv.pdf`, delete the `"!cv.qmd"` line, add CV back to the navbar and the about links.
+  replace `cv.pdf`, delete the `"!cv.qmd"` line, add CV back to the navbar and to `.links` in
+  `index.qmd`.
 - `photo.jpg` — placeholder, unreferenced and therefore not published. To add a real photo: replace
   it, then add the line `![](photo.jpg){.photo fig-alt="Supeng He"}` right after `::: {.intro}` in
   `index.qmd`. The layout then moves name, position, links and bio to the right of the photo.
@@ -76,11 +77,11 @@
 - `_quarto.yml` — navbar Research and Projects, no search box, never collapsed; site description and
   `open-graph` for search results and link previews (each page also has a `description-meta`; keep
   it in line with the page text); footer GitHub only (add email/LinkedIn when
-  provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources`: `CNAME` and
-  `assets/projects/**`
+  provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources`: `CNAME`,
+  `assets/fonts/**` and `assets/projects/**`; preload of the two main fonts
 - `.gitignore` — `/.quarto/`, `/_site/`, plus local-only `/.venv/`, `/.idea/`, `/_environment.local`
-- `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (Google Fonts,
-  via flatly's `$web-font-path`), smaller type scale (h1 1.85rem, h2 1.4rem, h3 1.2rem, lead
+- `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (served from
+  `assets/fonts/`, latin subsets, so the text does not jump while loading), smaller type scale (h1 1.85rem, h2 1.4rem, h3 1.2rem, lead
   1.1rem), navy navbar and headings and deep-blue links instead of flatly's grey-blue and teal, and
   one 1000px column shared by navbar, pages and footer. `body-classes: cv-layout` (Home and Research)
   puts section titles in a narrow left column with the text on the right, like a CV; below 800px
