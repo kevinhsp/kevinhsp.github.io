@@ -14,7 +14,8 @@
   `quarto render` and commit the updated `_freeze/`.
 - Custom domain: `CNAME` in the repo root contains `supenghe.com` and is copied into the site via
   `project: resources`.
-- DNS lives on Cloudflare and is managed by hand by Supeng (never via tooling). Required records:
+- DNS lives on Cloudflare. Change a record only when Supeng asks for that exact change (the four A
+  records were switched to DNS only in Supeng's Chrome on 2026-12-22, at Supeng's request). Required records:
   A `@` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153;
   CNAME `www` → kevinhsp.github.io. All five must be "DNS only" (grey cloud, not proxied),
   otherwise GitHub cannot issue the TLS certificate. GitHub Settings → Pages: custom domain
@@ -37,7 +38,7 @@
   - `quarto publish gh-pages --no-prompt --no-browser` — manual publish (CI normally does this)
 
 ## Site structure
-- `index.qmd` — home page (no photo for now, decided 2026-11-23). Title block: name and position
+- `index.qmd` — home page (no photo yet; Supeng may add one later, 2026-12-22). Title block: name and position
   line. `.intro`: links (`.links`, GitHub only until Supeng gives an email and LinkedIn URL) and bio
   paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "I am applying to PhD
   programs for Fall 2027", wording set by Supeng on 2026-12-03; no industry background, Supeng
@@ -127,9 +128,9 @@
 - [x] First `quarto publish gh-pages` done
 - [x] GitHub Actions publish workflow green (first run 2026-10-06, 29 s, no Python needed)
 - [x] Pages source set to `gh-pages` (via gh api; custom domain supenghe.com already recorded)
-- [ ] Cloudflare DNS records added (Supeng, by hand; placeholder CNAME deleted 2026-11-23,
-  A records still need Proxy status set to DNS only)
-- [ ] Custom domain verified and Enforce HTTPS on (Supeng, by hand)
+- [x] Cloudflare DNS records added (placeholder CNAME deleted 2026-11-23, A records set to DNS only
+  2026-12-22; GitHub's domain check passes for supenghe.com and www)
+- [ ] TLS certificate issued by GitHub, then Enforce HTTPS on
 
 ## Reference sites studied (2026-10-06)
 Structure of the home and research pages follows what well-made predoc/RA sites do:
