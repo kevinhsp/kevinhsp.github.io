@@ -38,8 +38,8 @@ My research focuses on the "last mile" of applying AI in business: bridging the 
 [**RLHF Pipeline**](projects.qmd#rlhf)\
 Teaching a language model which answers are better.
 
-[**Screen-Understanding Agent**](projects.qmd#screen-agent)\
-An AI agent that reads the screen and plans the next step.
+[**Computer-Use Agent**](projects.qmd#computer-use-agent)\
+An AI agent that decides what to click and type on a computer.
 
 [**Deep Reinforcement Learning**](projects.qmd#deep-rl)\
 Teaching a simulated robot to run by trial and error.
@@ -49,11 +49,11 @@ A small language model, built from scratch, that learns to write.
 :::
 
 ::: {}
-::: {.stage data-compact="screen-agent" data-label="Animation: the screen-understanding agent finds the elements on a flight search page and plans its steps."}
+::: {.stage data-compact="computer-use-agent" data-label="Animation: the computer-use agent finds the elements on a flight search page and chooses what to click and type."}
 :::
 
 ::: {.caption}
-The screen-understanding agent plans a flight search.
+The computer-use agent sets up a flight search.
 :::
 :::
 

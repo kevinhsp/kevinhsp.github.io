@@ -50,7 +50,8 @@
   (Supeng, 2026-12-22). Written for a business-school IS reader: every project starts with a one-line
   tagline in plain words, says what was done and what came out ("Result."), and keeps the jargon in
   the grey "Technical details" note. RLHF, Deep RL and GPT are text with one static `.exhibit` next
-  to it (`.split`); only the screen-understanding agent is animated, because Supeng found forced
+  to it (`.split`); only the computer-use agent is animated (renamed from "Screen-Understanding
+  Agent" by Supeng on 2026-12-22; its GitHub repo keeps the old name), because Supeng found forced
   animations wrong for the other three.
 - `assets/projects/` — `projects.css` (layout of the page and of "Selected projects" on the home
   page) and `agent.js`, which draws the agent replay into each `.stage` from `data/agent.json` and
