@@ -1,6 +1,7 @@
 ---
 title: "Projects"
-page-layout: full
+description-meta: "Four projects by Supeng He: training a language model on feedback, a computer-use agent, deep reinforcement learning, and a small GPT built from scratch."
+image: assets/projects/img/robot-after.webp
 css: assets/projects/projects.css
 include-after-body:
   text: |

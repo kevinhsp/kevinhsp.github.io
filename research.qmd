@@ -1,5 +1,7 @@
 ---
 title: "Research"
+description-meta: "Research by Supeng He, W. P. Carey School of Business, Arizona State University: why players leave an online multiplayer game platform."
+body-classes: cv-layout
 ---
 
 ## Work in Progress

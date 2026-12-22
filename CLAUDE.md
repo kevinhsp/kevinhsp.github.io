@@ -37,8 +37,8 @@
   - `quarto publish gh-pages --no-prompt --no-browser` — manual publish (CI normally does this)
 
 ## Site structure
-- `index.qmd` — about page, template `solana` (no photo for now, decided 2026-11-23). Header: name,
-  position line, links (GitHub only until Supeng gives an email and LinkedIn URL). Body: bio
+- `index.qmd` — home page (no photo for now, decided 2026-11-23). Title block: name and position
+  line. `.intro`: links (`.links`, GitHub only until Supeng gives an email and LinkedIn URL) and bio
   paragraph (ASU W. P. Carey RA with Kan Xu, Ohio State AI-agents RA, bold "I am applying to PhD
   programs for Fall 2027", wording set by Supeng on 2026-12-03; no industry background, Supeng
   2026-12-22: the page is mainly about the research interests), "Research interests" (the three questions from Supeng's SOP), "Current research", "Selected projects" (four
@@ -69,16 +69,22 @@
   `project: render: ["*.qmd", "!cv.qmd"]`, and CV is not in the navbar or links. To publish the CV:
   replace `cv.pdf`, delete the `"!cv.qmd"` line, add CV back to the navbar and the about links.
 - `photo.jpg` — placeholder, unreferenced and therefore not published. To add a real photo: replace
-  it, then add `image: photo.jpg` to `index.qmd` (consider switching back to template `trestles`).
+  it, then add the line `![](photo.jpg){.photo fig-alt="Supeng He"}` right after `::: {.intro}` in
+  `index.qmd`. The layout then moves name, position, links and bio to the right of the photo.
+- `favicon.png` — browser tab icon, "SH" on navy.
 - `404.qmd`
-- `_quarto.yml` — navbar Research and Projects; footer GitHub only (add email/LinkedIn when
+- `_quarto.yml` — navbar Research and Projects, no search box, never collapsed; site description and
+  `open-graph` for search results and link previews (each page also has a `description-meta`; keep
+  it in line with the page text); footer GitHub only (add email/LinkedIn when
   provided); theme flatly + `custom.scss`; `execute: freeze: auto`; `resources`: `CNAME` and
   `assets/projects/**`
 - `.gitignore` — `/.quarto/`, `/_site/`, plus local-only `/.venv/`, `/.idea/`, `/_environment.local`
 - `custom.scss` — overrides on flatly: Source Serif 4 headings + Source Sans 3 body (Google Fonts,
   via flatly's `$web-font-path`), smaller type scale (h1 1.85rem, h2 1.4rem, h3 1.2rem, lead
-  1.1rem), deep-blue links and navbar highlight instead of flatly's teal, and one rule that keeps
-  the solana home page left-aligned below 992px (solana centres everything there). Keep it small.
+  1.1rem), navy navbar and headings and deep-blue links instead of flatly's grey-blue and teal, and
+  one 1000px column shared by navbar, pages and footer. `body-classes: cv-layout` (Home and Research)
+  puts section titles in a narrow left column with the text on the right, like a CV; below 800px
+  everything is one column. Keep it small.
 - Look and feel (decided 2026-10-06): conservative business-school style — navy navbar (flatly),
   deep-blue accents, white background, no gimmicks. The agent replay is the one exception
   (Supeng, 2026-12-22).

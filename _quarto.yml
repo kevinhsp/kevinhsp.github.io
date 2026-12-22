@@ -10,12 +10,18 @@ project:
     - "!posts/"
   resources:
     - CNAME
+    - "assets/fonts/**"
     - "assets/projects/**"
 
 website:
   title: "Supeng He"
   site-url: "https://supenghe.com"
+  description: "Supeng He, research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University. Research on applying AI in business."
+  favicon: favicon.png
+  open-graph: true
+  search: false
   navbar:
+    collapse: false
     right:
       - text: Research
         href: research.qmd
@@ -33,6 +39,10 @@ format:
     theme:
       - flatly
       - custom.scss
+    include-in-header:
+      text: |
+        <link rel="preload" href="/assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+        <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 
 execute:
   freeze: auto

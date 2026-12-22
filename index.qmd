@@ -1,20 +1,24 @@
 ---
 title: "Supeng He"
 subtitle: "Research Assistant with Kan Xu, W. P. Carey School of Business, Arizona State University"
+description-meta: "Supeng He is a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, working on how to apply AI in business."
+body-classes: cv-layout
 css: assets/projects/projects.css
 include-after-body:
   text: |
     <noscript><style>.stage { display: none; }</style></noscript>
     <script src="assets/projects/agent.js"></script>
-about:
-  template: solana
-  links:
-    - icon: github
-      text: GitHub
-      href: "https://github.com/kevinhsp"
 ---
 
+::: {.intro}
+
+::: {.links}
+[[]{.bi .bi-github} GitHub](https://github.com/kevinhsp)
+:::
+
 I am a research assistant in Information Systems at the W. P. Carey School of Business, Arizona State University, where I work with Professor Kan Xu. I have also worked as a research assistant on AI agents in the Computer Science Department at Ohio State University. **I am applying to PhD programs for Fall 2027**.
+
+:::
 
 ## Research interests
 

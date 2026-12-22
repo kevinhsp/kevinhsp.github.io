@@ -37,17 +37,13 @@
 }
 
 /* Projects page */
-.project,
 main:has(.project) #title-block-header {
-  max-width: 1000px;
-  margin-inline: auto;
-}
-main:has(.project) #title-block-header {
-  margin-bottom: 1.8rem;
+  margin-bottom: 1.7rem;
 }
 .project {
-  margin-bottom: 4rem;
-  scroll-margin-top: 100px;
+  padding: 1.5rem 0 2.4rem;
+  border-top: 1px solid #dfe5ec;
+  scroll-margin-top: 54px;
 }
 /* Quarto's own offset for the fixed navbar is added after the browser has already jumped,
    so links from other pages would land under the navbar. The scroll margin above replaces it. */
@@ -142,16 +138,18 @@ section.project:target::before {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1.2rem 1.8rem;
-  align-items: center;
-  margin: 0.9rem 0 1.6rem;
+  align-items: start;
 }
 .picks .stage {
   height: 235px;
   margin: 0;
 }
 .picks p {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.8rem;
   line-height: 1.45;
+}
+.picks p:last-child {
+  margin-bottom: 0;
 }
 .picks .caption p {
   margin: 0.45rem 0 0;
