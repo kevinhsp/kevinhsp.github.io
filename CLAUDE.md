@@ -133,7 +133,7 @@
 - [x] Cloudflare DNS records added (placeholder CNAME deleted 2026-11-23, A records set to DNS only
   2026-12-22; GitHub's domain check passes for supenghe.com and www)
 - [x] TLS certificate issued by GitHub on 2026-12-22 for supenghe.com and www (GitHub renews it)
-- [ ] Enforce HTTPS on (only after Supeng's OK)
+- [x] Enforce HTTPS on (2026-12-22)
 
 ## Reference sites studied (2026-10-06)
 Structure of the home and research pages follows what well-made predoc/RA sites do:
